@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classes in Javascript</title>
+
+</head>
+<body>
+    
+
+    <script>
+        /* functions in object also called METHODS */
+
+        /* Simple calculator Object */
+        const calculator = {
+            value: 10, 
+            add: function(num){
+                return calculator.value + num;
+            },
+            subtract: function(num){
+                return calculator.value - num;
+            },
+            multiply: function(num){
+                return calculator.value * num;
+            },
+            divide: function(num){
+                return calculator.value / num;
+            }
+        };
+
+        console.log(calculator);
+        console.log(calculator.value);
+        console.log(calculator.add);
+        console.log(calculator.add(5));
+        console.log(calculator.multiply(7));
+        console.log(calculator.divide(10));
+        console.log(calculator.subtract(200));
+
+
+        /* User Profile Object */
+        const userProfile = {
+            name: 'Alice',
+            age: 25,
+            city: 'New Work',
+
+            introduce: function(){
+                return "Hi, I'm " + userProfile.name + ' from ' + userProfile.city;
+            }
+        }
+
+        console.log(userProfile.introduce());
+
+        /* Functions returning objects */
+
+        function createPerson(name,age){
+            return {
+                name: name,
+                age : age,
+                introduce: function(){
+                    return `Hi, I am ${name} and I am ${age} years old.`
+                },
+                celebrateBirthday: function(){
+                    return "Next year I'll be " + (age + 1);
+                }
+            }
+        }
+
+        const person1 = createPerson('Bisrat', 16);
+        console.log(person1.introduce());
+    </script>
+</body>
+</html>

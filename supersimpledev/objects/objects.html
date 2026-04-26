@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects</title>
+</head>
+<body>
+    <button onclick="
+        let count = 0;
+        count++;
+        localStorage.setItem('count', JSON.stringify(count));
+        console.log(JSON.parse(localStorage.getItem('count')));
+        
+        console.log('Counts ', count);
+        ">Add 1</button>
+    <script>
+    //    let products = {
+    //     name : 'shirt',
+    //     'delivery-time': '1 day ',
+    //     rating : {
+    //         stars : 4.5,
+    //         count : 87
+    //     },
+    //     fun: function function1(){
+    //         console.log('Function inside object');
+    //     },
+    //     truthy : true
+    //    } ;
+    //    console.log(products);
+    //    console.log(products.name);
+    //    console.log(products['name']);
+    //    console.log(products["delivery-time"]);
+    //    console.log(products.rating.starts);
+    //    console.log(products.rating.count);
+    //    products.fun();
+
+    //    //function inside object is call Method
+       
+    //    JSON.stringify(products);
+    //    const jsonString = JSON.stringify(products);
+    //    console.log(jsonString);
+    //    JSON.parse(jsonString);
+    //    console.log(JSON.parse(jsonString));
+
+    //    console.log(localStorage.getItem('message'));
+    //    localStorage.setItem('message', 'hello');
+
+    //    console.log(localStorage.getItem('data'));
+    //    localStorage.setItem('data', 'My name is Bisrat');
+
+    //    localStorage.setItem('friendName', 'Asres Abera');
+    //    console.log(localStorage.getItem('friendName'));
+
+    </script>
+</body>
+</html>

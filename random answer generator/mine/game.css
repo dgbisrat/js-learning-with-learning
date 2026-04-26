@@ -1,0 +1,59 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container{
+    background-color: azure;
+    padding: 60px;
+    border: 3px solid lightblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-height: 500px;
+    height: 400px;
+}
+.second-container{
+    display: flex;
+    justify-content: space-between;
+   align-items: center;
+   gap: 30px;
+
+   
+}
+.score,p{
+    text-align: center;
+}
+h2,p{
+    color: purple;
+}
+
+.result{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.button-container{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-left: 26px;
+    
+}
+
+.reset-btn{
+    margin-top: 10px;
+    /* margin-left: 90px; */
+    margin-top: 20px;
+}
+
+button{
+    background-color: lightskyblue;
+    color: white;
+    font-size: 19px;
+    border: none;
+    padding: 5px 8px;
+}

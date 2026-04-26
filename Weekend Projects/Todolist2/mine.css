@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+html{
+    font-size: 22px;
+}
+
+body{
+    height: 100vh;
+}
+
+.container{
+    background-color: lightblue;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box{
+    background-color: white;
+    padding: 40px 70px;
+    border-radius: 10px;
+    width: 500px;
+}
+
+.box h2{
+    font-size: 40px;
+}
+
+.box .title_holder{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.tasks{
+    padding-top: 15px;
+    
+}
+
+.action{
+    background-color: lightgray;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 20px;
+    
+}
+
+.action input{
+    font-size: 22px;
+    border-radius: 20px;
+    flex: 1;
+    padding: 3px 15px;
+    border: none;
+    background-color: transparent;
+    outline: none;
+}
+
+.action button{
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    padding: 8px;
+    border: none;
+    border-radius: 20px;
+    width: 80px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+ul{
+    margin-top: 35px;
+    border-radius: 10px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    max-height: 200px;
+}
+
+ul li{
+     background-color: lightblue;
+    list-style: none;
+    margin-bottom: 10px;
+    padding: 12px 40px 12px 50px;
+    border-radius: 10px;
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    word-break: break-word;
+}
+
+ul li span{
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+    text-align: center;
+    border-radius: 50%;   
+}
+
+ul li span:hover{
+    background-color: lightgrey;
+}
+
+ul li span:hover{
+    background-color: #e8e8e8;
+}
+
+ul li span:active{
+    color: red;
+}
+
+ul li::before{
+    content: '';
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-image: url(img/unchecked.png);
+    position: absolute;
+    left: 12px;
+}
+
+ul li.checked{
+    text-decoration: line-through;
+    color: #555;
+}
+
+ul li.checked::before{
+    background-image: url(img/checked.jfif);
+    background-position: center;
+    background-size: cover;
+
+}

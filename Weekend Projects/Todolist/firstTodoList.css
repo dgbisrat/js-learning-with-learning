@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+};
+body{
+    min-height: 100vh;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(145deg,green, blue);
+    min-height: 100vh;
+}
+
+.title{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    vertical-align: center;
+    
+}
+
+.tasks{
+    padding-bottom: 15px;
+    font-weight: bold;
+
+}
+
+.inner-task{
+    color: green;
+}
+
+.container_title{
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.container .box{
+    background-color: white;
+    padding: 30px 60px;
+    border-radius: 10px;
+    overflow: scroll;
+}
+
+.implementer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: ;
+    border-radius: 30px;
+    padding-left: 20px;
+}
+
+.implementer input{
+    border-radius: 20px;
+    padding: 10px;
+    width: 250px;
+    margin-right: 0;
+    outline: none;
+    flex: 1;
+    border: none;
+    background-color: transparent   
+};
+
+#button{
+    width: 200px;
+}
+
+.implementer #button{
+    background-color: rgb(0, 186, 0);
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    border-radius: 20px;
+    padding:10px;
+    width: 80px;
+    border: none;
+    cursor: pointer;
+    margin: 0;
+    
+}
+
+.implementer #button:active{
+    background-color: rgb(0, 93, 0);
+}
+
+ul{
+    list-style: none;
+    margin-top: 30px;
+}
+
+ul li{
+    background-color: aliceblue;
+    font-weight: bold;
+    margin-bottom: 15px;
+    padding: 12px 8px 12px 50px;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+    position: relative;
+}
+
+ul li::before{
+    content :'';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url(img/unchecked.png);
+    background-size: cover;
+    background-position: center;
+    top: 12px;
+    left: 8px;
+}
+
+ul li.checked{
+    color: #555;
+    text-decoration: line-through;
+}
+
+ul li.checked::before{
+    content: '';
+    background-image: url(img/checked.jfif);
+}
+
+ul li span {
+ position: absolute;
+ right: 0;
+ top: 5px;
+ padding-bottom: 10px;
+ width: 40px;
+ height: 40px;
+ font-size: 22px;
+ color: #555 ;
+ text-align: center;
+ border-radius: 50%;
+}
+
+ul li span:hover{
+    background-color: #edeefe;
+}
+
+ul li span:active{
+    color: red;
+};
+
+
+.score{
+    text-align: center;
+}

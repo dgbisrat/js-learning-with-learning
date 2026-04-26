@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: azure;
+
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    background-color: lightsalmon;
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.container:hover{
+    box-shadow: 0 0 10px lightpink;
+}
+
+button{
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    height: 50px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+button:hover{
+    box-shadow:  0 0  10px white;
+    transform: translateY(-3px);
+    transition: all 0.5s;
+}
+
+button:active{
+    padding: 12px 17px;
+    background-color: rgb(218, 217, 217);
+}

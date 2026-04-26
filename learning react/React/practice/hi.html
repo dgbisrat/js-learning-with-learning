@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World!</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.3.1/react.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.3.1/react-dom.min.js"></script>
+    <script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+</head>
+<body>
+    
+
+    <div id="app"></div>
+
+    <script type="text/babel">
+        ReactDOM.render(<h1>Hello World!</h1>,document.getElementById('app'), () => console.log('Rendering completed successfuly!'));
+
+        ReactDOM.render(
+            <h1>Hello Bisrat </h1>,
+            document.getElementById('app'),
+            () => {
+                console.log('You are a great in React!')
+            }
+        );
+
+
+        class HelloWorld extends React.Component {
+            render() {
+                return (
+                    <h1 className = 'large'>Hello username!</h1>
+                )
+            }
+        }
+    </script>
+
+
+
+</body>
+</html>

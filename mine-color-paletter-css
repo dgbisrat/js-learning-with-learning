@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Roboto, sans-serif;    
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: lightblue;
+}
+
+.container{
+    background-color: #fff;
+    padding: 30px 60px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+.container h2{
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.underline{
+    background-color: lightblue;
+    height: 6px;
+    width: 250px;
+    margin-left: 125px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, blue, purple);
+    margin-bottom: 30px;
+}
+
+.container .generate-btn{
+    width: 220px;
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: none;
+    font-size: 18px;
+    background: linear-gradient(135deg, blue, purple);
+    color: white;
+    margin-bottom: 30px;
+    cursor: pointer;
+    
+}
+.boxes{
+    display: flex;
+    flex-direction: row;
+}
+
+.boxes .box{
+    height: 120px;
+    width: 120px;
+    margin-right: 10px;
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+}
+
+
+.box .first-color{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.box .first-btn{
+    width: 100%;
+    border: none;
+    padding: 5px;
+    text-align: left;
+    padding-left: 10px;
+}
+
+.box .second-color{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.box .second-btn{
+    width: 100%;
+    border: none;
+    padding: 5px;
+    text-align: left;
+    padding-left: 10px;
+}
+
+.box .third-color{
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.box .third-btn{
+    width: 100%;
+    border: none;
+    padding: 5px;
+    text-align: left;
+    padding-left: 10px;
+}
+
+
+.box .fourth-color{
+    width: 100px;
+    height: 100px;
+    background-color: indigo;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.box .fourth-btn{
+    width: 100%;
+    border: none;
+    padding: 5px;
+    text-align: left;
+    padding-left: 10px;
+}
+
+.box .fifth-color{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.box .fifth-btn{
+    width: 100%;
+    border: none;
+    padding: 5px;
+    text-align: left;
+    padding-left: 10px;
+}

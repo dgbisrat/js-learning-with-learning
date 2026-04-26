@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local</title>
+    <link rel="stylesheet" href="local.css">
+</head>
+<body>
+    <div id="stored"></div>
+
+    <script>
+        let message = "Hello storage!";
+        localStorage.setItem('greeting', message);
+
+        if(localStorage.getItem('greeting')){
+            document.getElementById('stored').innerHTML = localStorage.getItem('message');
+        }
+    </script>
+</body>
+</html>

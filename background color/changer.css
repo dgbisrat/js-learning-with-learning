@@ -1,0 +1,50 @@
+
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.container{
+    background-color: lightcoral;
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    padding: 50px;
+    border-radius: 15px;
+}
+
+.container:hover{
+    box-shadow: 0px 0px 20px lightcyan;
+}
+
+button{
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+
+}
+
+.red{
+    background-color: red;
+    color: white;
+    font-weight: bold;
+}
+
+.blue{
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+}
+
+.green{
+    background-color: green;
+    color: white;
+    font-weight: bold;
+}
